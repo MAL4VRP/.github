@@ -1,3 +1,3 @@
 # MAL4VRP
 
-MAL4VRP is a research-driven community exploring the intersection of Machine Learning and combinatorial logistics — applying Neural Combinatorial Optimization techniques to tackle Vehicle Routing Problems (VRPs).
+Open-source work toward foundation models for neural vehicle routing. The organization page is [profile/README.md](profile/README.md).
