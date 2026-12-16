@@ -1,10 +1,17 @@
-<p align="center">
-  <img src="banner.png" alt="MAL4VRP Logo" width="650">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="banner-dark.png"><img src="banner-light.png" alt="MAL4VRP" width="650"></picture></p>
+
+<p align="center"><b>Toward foundation models for neural routing.</b></p>
+
+<p>MAL4VRP builds open-source tools for solving vehicle routing problems with learned methods.</p>
+
+<p align="left">
+<a href="https://github.com/MAL4VRP/maenvs4vrp"><picture><source media="(prefers-color-scheme: dark)" srcset="card-maenvs4vrp-dark.png"><img src="card-maenvs4vrp.png" alt="maenvs4vrp: multi-agent environments for vehicle routing" width="49%"></picture></a>
+<a href="https://github.com/hugoguh/offline-neural-routing"><picture><source media="(prefers-color-scheme: dark)" srcset="card-offline-dark.png"><img src="card-offline.png" alt="offline-neural-routing: offline neural route planner" width="49%"></picture></a>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="card-wikion-dark.png"><img src="card-wikion.png" alt="Wikion NCO, coming soon" width="49%"></picture>
 </p>
 
+<p>maenvs4vrp: <a href="https://maenvs4vrp.readthedocs.io/en/latest/">Docs</a> ·
+<a href="https://pubsonline.informs.org/doi/10.1287/ijoc.2025.1211">Paper (INFORMS Journal on Computing)</a></p>
 
-MAL4VRP is an open research community exploring the intersection of Machine Learning and combinatorial logistics. We develop Environments, Multi-Agent Learning algorithms, and benchmarks that leverage Neural Combinatorial Optimization to solve Vehicle Routing Problems (VRPs).
-
-## Contributing
-
-We welcome contributions from researchers, students, practitioners, and industry partners working on routing, logistics, machine learning, and optimization. Our goal is to foster collaboration between academia and industry to advance intelligent decision-making for real-world logistics applications.
+<p>Issues and pull requests are welcome in each project's repository.</p>
