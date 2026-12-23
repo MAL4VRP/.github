@@ -8,7 +8,7 @@
 <a href="https://github.com/MAL4VRP/maenvs4vrp"><picture><source media="(prefers-color-scheme: dark)" srcset="card-maenvs4vrp-dark.png"><img src="card-maenvs4vrp.png" alt="maenvs4vrp: multi-agent environments for vehicle routing" width="49%"></picture></a>
 <a href="https://github.com/hugoguh/offline-neural-routing"><picture><source media="(prefers-color-scheme: dark)" srcset="card-offline-dark.png"><img src="card-offline.png" alt="offline-neural-routing: offline neural route planner" width="49%"></picture></a>
 <br>
-<a href="https://mal4vrp.github.io/wikion-nco/"><picture><source media="(prefers-color-scheme: dark)" srcset="card-wikion-nco-dark.png"><img src="card-wikion-nco.png" alt="Wikion NCO: a reference wiki on neural combinatorial optimization" width="49%"></picture></a>
+<a href="https://github.com/MAL4VRP/wikion-nco"><picture><source media="(prefers-color-scheme: dark)" srcset="card-wikion-nco-dark.png"><img src="card-wikion-nco.png" alt="Wikion NCO: a reference wiki on neural combinatorial optimization" width="49%"></picture></a>
 </p>
 
 <p>maenvs4vrp: <a href="https://maenvs4vrp.readthedocs.io/en/latest/">Docs</a> ·
